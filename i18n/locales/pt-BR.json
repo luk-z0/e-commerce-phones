@@ -1,22 +1,17 @@
 {
-    "header": {
-        "title": "Loja de Celulares",
-        "home": "Início",
-        "about": "Sobre",
-        "contact": "Contato",
-        "language": "Idioma",
-        "products": "Produtos",
-        "login": "Entrar"
-    },
-    "footer": {
-        "copyright": "Meu E-commerce. Todos os direitos reservados."
-    },
-    "smartphones": {
-        "title": "Detalhes do Smartphone",
-        "subtitle": "Explore nossa coleção de celulares de última geração."
-    },
-    "login": {
-        "title": "Entrar",
-        "google": "Entrar com Google"
-    }
+  "nav": { "skip": "Ir para o conteúdo", "label": "Principal", "admin": "Painel", "logout": "Sair", "login": "Entrar", "menu": "Menu", "cart": "Carrinho, {n} itens", "switchLanguage": "Switch to English" },
+  "home": { "empty": "A loja está sendo montada" },
+  "error": { "missing": "Esta página não existe", "missingText": "O endereço mudou ou o celular saiu da loja.", "broken": "Algo deu errado aqui", "brokenText": "Atualize a página. Se continuar, tente de novo em alguns minutos.", "back": "Ver celulares" },
+  "viewer": { "label": "{name} em 3D. Arraste ou use as setas para girar.", "models": "Modelo no palco", "sides": "Ver por outro lado", "front": "Frente", "screen": "Tela", "camera": "Câmera", "side": "Lateral", "back": "Traseira" },
+  "catalog": { "title": "Celulares", "brand": "Marca", "all": "Todas", "sort": "Ordenar", "sortDefault": "Ordem da loja", "sortLow": "Menor preço", "sortHigh": "Maior preço", "empty": "Nenhum celular à venda no momento." },
+  "product": { "color": "Cor", "storage": "Capacidade", "was": "De", "add": "Colocar no carrinho", "added": "Está no carrinho.", "goToCart": "Ir para o carrinho", "soldOut": "Esgotado", "specs": "Ficha técnica", "photo": "Foto {n} do {name}" },
+  "blog": { "title": "Blog", "empty": "Ainda não há posts publicados." },
+  "cart": {
+    "title": "Seu carrinho", "empty": "Nenhum celular aqui ainda.", "see": "Ver celulares", "qty": "Quantidade de {name}", "remove": "Tirar {name} do carrinho", "total": "Total",
+    "name": "Nome completo", "email": "E-mail", "phone": "Telefone com DDD", "address": "Endereço de entrega", "note": "Observação (opcional)",
+    "nameError": "Escreva seu nome completo.", "emailError": "Confira o e-mail, por exemplo nome{'@'}site.com.", "phoneError": "Inclua o DDD e o número.", "addressError": "Inclua rua, número, bairro e cidade.",
+    "check": "Confira os campos marcados.", "failed": "O pedido não foi enviado. Verifique sua conexão e tente de novo.", "send": "Enviar pedido", "sending": "Enviando", "how": "Você não paga agora. Entramos em contato para combinar pagamento e entrega.",
+    "done": "Pedido enviado", "doneText": "Guarde este código. Vamos falar com você para combinar pagamento e entrega.", "keepLooking": "Ver mais celulares"
+  },
+  "login": { "title": "Entrar", "google": "Entrar com Google", "email": "E-mail", "password": "Senha", "enter": "Entrar", "wrong": "E-mail ou senha incorretos.", "wait": "Muitas tentativas. Aguarde alguns minutos.", "failed": "Não foi possível entrar agora. Tente de novo.", "googleFailed": "O login com Google não foi concluído. Tente de novo." }
 }

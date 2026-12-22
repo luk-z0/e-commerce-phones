@@ -1,22 +1,17 @@
 {
-    "header": {
-        "title": "Phone Store",
-        "home": "Home",
-        "about": "About",
-        "contact": "Contact",
-        "language": "Language",
-        "products": "Products",
-        "login": "Login"
-    },
-    "footer": {
-        "copyright": "My E-commerce. All rights reserved."
-    },
-    "smartphones": {
-        "title": "Smartphone Details",
-        "subtitle": "Explore our collection of cutting-edge mobile phones."
-    },
-    "login": {
-        "title": "Login",
-        "google": "Login with Google"
-    }
+  "nav": { "skip": "Skip to content", "label": "Main", "admin": "Admin", "logout": "Log out", "login": "Log in", "menu": "Menu", "cart": "Cart, {n} items", "switchLanguage": "Mudar para português" },
+  "home": { "empty": "The store is being set up" },
+  "error": { "missing": "This page does not exist", "missingText": "The address changed or the phone left the store.", "broken": "Something went wrong here", "brokenText": "Reload the page. If it continues, try again in a few minutes.", "back": "See phones" },
+  "viewer": { "label": "{name} in 3D. Drag or use the arrow keys to turn it.", "models": "Phone on stage", "sides": "See another side", "front": "Front", "screen": "Screen", "camera": "Camera", "side": "Side", "back": "Back" },
+  "catalog": { "title": "Phones", "brand": "Brand", "all": "All", "sort": "Sort", "sortDefault": "Store order", "sortLow": "Lowest price", "sortHigh": "Highest price", "empty": "No phones for sale right now." },
+  "product": { "color": "Colour", "storage": "Storage", "was": "Was", "add": "Add to cart", "added": "It is in your cart.", "goToCart": "Go to cart", "soldOut": "Sold out", "specs": "Specifications", "photo": "Photo {n} of {name}" },
+  "blog": { "title": "Blog", "empty": "No posts published yet." },
+  "cart": {
+    "title": "Your cart", "empty": "No phones here yet.", "see": "See phones", "qty": "Quantity of {name}", "remove": "Remove {name} from cart", "total": "Total",
+    "name": "Full name", "email": "Email", "phone": "Phone with area code", "address": "Delivery address", "note": "Note (optional)",
+    "nameError": "Enter your full name.", "emailError": "Check the email, for example name{'@'}site.com.", "phoneError": "Include the area code and number.", "addressError": "Include street, number, district and city.",
+    "check": "Check the highlighted fields.", "failed": "The order was not sent. Check your connection and try again.", "send": "Send order", "sending": "Sending", "how": "You do not pay now. We contact you to arrange payment and delivery.",
+    "done": "Order sent", "doneText": "Keep this code. We will contact you to arrange payment and delivery.", "keepLooking": "See more phones"
+  },
+  "login": { "title": "Log in", "google": "Log in with Google", "email": "Email", "password": "Password", "enter": "Log in", "wrong": "Wrong email or password.", "wait": "Too many attempts. Wait a few minutes.", "failed": "Could not log in right now. Try again.", "googleFailed": "Google login was not completed. Try again." }
 }

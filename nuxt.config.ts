@@ -1,32 +1,47 @@
+import { Verde } from './app/theme'
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
-  devtools: { enabled: true },
-  modules: [
-    '@nuxt/image',
-    '@nuxt/test-utils',
-    '@nuxt/ui',
-    '@nuxtjs/i18n',
-    '@prisma/nuxt',
-    'nuxt-auth-utils',
-    '@nuxt/icon',
+  compatibilityDate: '2026-12-01',
+  devtools: { enabled: false },
+  modules: ['@primevue/nuxt-module', '@nuxtjs/i18n', 'nuxt-auth-utils'],
+  components: [{ path: '~/components', pathPrefix: false }],
+  css: [
+    '@fontsource-variable/anybody/standard.css',
+    '@fontsource-variable/onest/index.css',
+    'primeicons/primeicons.css',
+    '~/assets/css/main.css',
   ],
-  css: ['~/assets/css/main.css'],
+  app: {
+    head: {
+      meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
+      link: [{ rel: 'icon', href: '/favicon.ico' }],
+    },
+  },
+  primevue: {
+    options: {
+      ripple: false,
+      theme: { preset: Verde, options: { darkModeSelector: '.sem-modo-escuro' } },
+    },
+  },
   i18n: {
     strategy: 'no_prefix',
+    defaultLocale: 'pt-BR',
+    langDir: 'locales',
     locales: [
-      { code: 'pt-BR', name: 'Português (Brasil)', file: 'pt-BR.json', flag: 'flag:br-4x3', slot: 'country' as const },
-      { code: 'en', name: 'English', file: 'en-US.json', flag: 'flag:us-4x3', slot: 'country' as const },
+      { code: 'pt-BR', language: 'pt-BR', name: 'Português', file: 'pt-BR.json' },
+      { code: 'en', language: 'en-US', name: 'English', file: 'en-US.json' },
     ],
-    defaultLocale: 'pt_br',
-    langDir: 'locales/',
+    detectBrowserLanguage: { useCookie: true, cookieKey: 'idioma', redirectOn: 'root' },
   },
   runtimeConfig: {
-    auth: {
-      google: {
-        clientId: process.env.NUXT_OAUTH_GOOGLE_CLIENT_ID || '',
-        clientSecret: process.env.NUXT_OAUTH_GOOGLE_CLIENT_SECRET || ''
-      },
-    }
+    // Sobrescritos em runtime por NUXT_ADMIN_EMAILS e NUXT_UPLOAD_DIR.
+    adminEmails: '',
+    uploadDir: './.data/uploads',
+    oauth: { google: { clientId: '', clientSecret: '' } },
   },
+  routeRules: {
+    '/admin/**': { ssr: false },
+  },
+  typescript: { strict: true },
 })

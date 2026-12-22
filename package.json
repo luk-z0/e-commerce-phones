@@ -1,35 +1,63 @@
 {
-  "name": "nuxt-app",
+  "name": "e-commerce-phones",
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "nuxt build",
     "dev": "nuxt dev",
-    "generate": "nuxt generate",
-    "preview": "nuxt preview",
+    "build": "nuxt build",
+    "preview": "node --env-file=.env .output/server/index.mjs",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "db:local": "node scripts/db-local.mjs",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "tsx --env-file=.env prisma/seed.ts",
     "preinstall": "npx only-allow pnpm",
-    "postinstall": "nuxt prepare"
+    "postinstall": "prisma generate && nuxt prepare"
   },
   "packageManager": "pnpm@9.15.0",
   "dependencies": {
-    "@iconify-json/flag": "^1.2.9",
-    "@iconify-json/logos": "^1.2.9",
-    "@nuxt/icon": "^2.0.0",
-    "@nuxt/image": "^1.11.0",
-    "@nuxt/test-utils": "^3.19.2",
-    "@nuxt/ui": "^3.3.5",
-    "@nuxtjs/i18n": "^10.1.0",
-    "@prisma/extension-accelerate": "^2.0.2",
-    "@prisma/nuxt": "^0.3.0",
-    "nuxt": "^4.1.2",
-    "nuxt-auth-utils": "^0.5.25",
-    "typescript": "^5.9.2",
-    "vue": "^3.5.21",
-    "vue-router": "^4.5.1"
+    "@fontsource-variable/anybody": "^5.3.1",
+    "@fontsource-variable/onest": "^5.3.2",
+    "@nuxtjs/i18n": "^10.8.0",
+    "@primeuix/themes": "2",
+    "@primevue/core": "4.5.5",
+    "@primevue/nuxt-module": "4.5.5",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "markdown-it": "^15.2.0",
+    "nuxt": "4.7.1",
+    "nuxt-auth-utils": "^0.6.5",
+    "primeicons": "7.0.0",
+    "primevue": "4.5.5",
+    "three": "^0.188.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6",
+    "zod": "^4.6.7"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "prisma",
+      "esbuild",
+      "sharp",
+      "@parcel/watcher",
+      "@embedded-postgres/linux-x64",
+      "unrs-resolver",
+      "vue-demi"
+    ]
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.68",
-    "@iconify-json/material-symbols-light": "^1.2.40",
-    "@types/node": "^24.6.0"
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "24",
+    "@types/pg": "^8.23.1",
+    "@types/three": "^0.188.0",
+    "embedded-postgres": "17.12.0-beta.19",
+    "prisma": "7.10.1",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.4"
   }
 }
